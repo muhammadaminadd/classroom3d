@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/cyber", "destination": "/index.html" },
+    { "source": "/cyber/(.*)", "destination": "/index.html" }
+  ]
+}
